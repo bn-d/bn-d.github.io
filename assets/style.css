@@ -44,6 +44,7 @@ body { overflow: hidden; }
 .meta span { margin: 0 .4em; }
 .links { margin-top: 6px; color: var(--dim); font: 13px/1.5 var(--mono); letter-spacing: .04em; }
 .links ul { list-style: none; margin-top: 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 14px 22px; line-height: 1; letter-spacing: .08em; text-transform: uppercase; }
+.links p + p { margin-top: 6px; }
 .links p a { transition: color .2s; }
 .links p a:hover { color: var(--fg); }
 .links li a { color: var(--dim); border-bottom: 1px solid var(--line); padding-bottom: 3px; transition: color .2s, border-color .2s; }
